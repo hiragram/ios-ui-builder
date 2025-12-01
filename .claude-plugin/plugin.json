@@ -1,0 +1,10 @@
+{
+  "name": "ios-ui-builder",
+  "version": "1.0.0",
+  "description": "SwiftUIを使ったiOSアプリのUI実装を支援するスキル。言葉での説明からView + #Preview macroを生成し、既存コンポーネントを活用しながら効率的にUIを構築します。",
+  "author": "hiragram",
+  "homepage": "https://github.com/hiragram/ios-ui-builder",
+  "repository": "https://github.com/hiragram/ios-ui-builder.git",
+  "license": "MIT",
+  "skills": "skills/"
+}
